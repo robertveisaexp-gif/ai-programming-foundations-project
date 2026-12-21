@@ -17,6 +17,8 @@ python -m notebook data_workflow.ipynb
 
 In Jupyter, choose **Run > Run All Cells**. Check that the notebook displays 891 rows, 15 columns and three figures.
 
+If an `AssertionError` appears, check the CSV and rerun from the first cell before using the figures. The checks compare the passenger records before and after cleaning and verify the totals by sex and class.
+
 ## Record dependencies
 
 After changing the environment, update the package list with `pip freeze > requirements.txt`.
